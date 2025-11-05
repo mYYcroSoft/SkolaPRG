@@ -29,3 +29,4 @@ class Doprava {
 
 $transport = Doprava::create('boat');
 $transport->drive();
+

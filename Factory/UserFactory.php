@@ -35,3 +35,4 @@ Class UserFactory {
 
 $admin = UserFactory::create('admin');
 echo $admin->getPermission();
+
